@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+<meta charset="UTF-8">
+<title>Taxi NS - Kontakt</title>
+<link rel="icon" href="../slike/logo.png" type="image/svg+xml">
+</head>
+<body>
+<header>
+<img src="../slike/logo.png" alt="Taxi NS logo" width="100">
+<nav>
+<a href="../index.html">Početna</a> |
+<a href="o-nama.html">O nama</a> |
+<a href="usluge.html">Usluge</a> |
+<a href="galerija.html">Galerija</a> |
+<a href="kontakt.html">Kontakt</a>
+</nav>
+</header>
+<main>
+<h1>Kontakt</h1>
+<p>Telefon: +381 1234 123</p>
+<p>Email: infotaxi@gmail.com</p>
+<p>Adresa: Novi Sad, Srbija</p>
+<form>
+<label>Ime i prezime: <input type="text" name="ime" required minlength="2"></label><br>
+<label>Email: <input type="email" name="email" required></label><br>
+<label>Telefon: <input type="tel" name="telefon"></label><br>
+<label>Datum vožnje: <input type="date" name="datum"></label><br>
+<label>Vreme vožnje: <input type="time" name="vreme"></label><br>
+<label>Broj putnika: <input type="number" name="putnici" min="1" max="6"></label><br>
+<label>Prtljag: <input type="checkbox" name="prtljag"></label><br>
+<label>Tip vozila:
+<select name="vozilo">
+<option value="standard">Standard</option>
+<option value="lux">Lux</option>
+</select>
+</label><br>
+<label>Plaćanje: 
+<input type="radio" name="placanje" value="kes">Keš
+<input type="radio" name="placanje" value="kartica">Kartica
+</label><br>
+<label>Dodatne informacije:<br><textarea name="poruka" rows="4" cols="40"></textarea></label><br>
+<label>Dodaj fajl: <input type="file" name="fajl" accept=".pdf,.jpg"></label><br>
+<button type="submit">Pošalji</button>
+<button type="reset">Obriši</button>
+</form>
+</main>
+</body>
+</html>
